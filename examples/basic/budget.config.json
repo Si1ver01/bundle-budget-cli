@@ -1,0 +1,7 @@
+{
+  "root": "dist",
+  "include": ["**/*.{js,css}"],
+  "budgets": [
+    { "name": "assets", "kind": "any", "maxBytes": 200000, "mode": "raw", "include": ["**/*"] }
+  ]
+}
